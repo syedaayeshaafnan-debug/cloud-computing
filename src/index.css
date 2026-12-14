@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /* Baby Pink */
+  --color-blush-50: #FDF5F8;
+  --color-blush-100: #FDEBF2;
+  --color-blush-200: #F9D5E5;
+  --color-blush-300: #F3B7D0;
+  --color-blush-400: #E58CB2;
+  --color-blush-600: #A93D6B;
+  --color-blush-700: #8D2F57;
+
+  /* Lavender */
+  --color-lavender-50: #F7F4FC;
+  --color-lavender-100: #EFE9F9;
+  --color-lavender-200: #DFD3F2;
+  --color-lavender-300: #C8B5E8;
+  --color-lavender-600: #6B4F9B;
+  --color-lavender-700: #553D80;
+
+  /* Warm Beige */
+  --color-beige-50: #FAF7F2;
+  --color-beige-100: #F4EDE2;
+  --color-beige-200: #E8DCCB;
+  --color-beige-300: #D8C7B0;
+
+  /* Cool Grey */
+  --color-stone-50: #FAFAFB;
+  --color-stone-100: #F4F4F6;
+  --color-stone-200: #E4E4E8;
+  --color-stone-300: #D2D2D8;
+  --color-stone-500: #6E6E77;
+  --color-stone-700: #3F3F46;
+  --color-stone-900: #18181B;
+}
+
+:root,
+[data-palette="blush-lavender-beige"] {
+  --ss-canvas: #FFFFFF;
+  --ss-hero-from: #F7F4FC;
+  --ss-hero-via: #FDF5F8;
+  --ss-hero-to: #FAF7F2;
+  --ss-band-warm: #FAF7F2;
+  --ss-band-lavender: #F7F4FC;
+  --ss-band-border: #E8DCCB;
+  --ss-accent-ink: #6B4F9B;
+  --ss-accent-rose: #A93D6B;
+  --ss-soft-pill: #EFE9F9;
+  --ss-soft-border: #DFD3F2;
+}
+
+[data-palette="lavender-beige"] {
+  --ss-canvas: #FAF7F2;
+  --ss-hero-from: #EFE9F9;
+  --ss-hero-via: #FAF7F2;
+  --ss-hero-to: #FAF7F2;
+  --ss-band-warm: #F4EDE2;
+  --ss-band-lavender: #EFE9F9;
+  --ss-band-border: #DFD3F2;
+  --ss-accent-ink: #553D80;
+  --ss-accent-rose: #6B4F9B;
+  --ss-soft-pill: #EFE9F9;
+  --ss-soft-border: #C8B5E8;
+}
+
+[data-palette="blush-grey"] {
+  --ss-canvas: #FFFFFF;
+  --ss-hero-from: #FDF5F8;
+  --ss-hero-via: #FFFFFF;
+  --ss-hero-to: #FFFFFF;
+  --ss-band-warm: #FAFAFB;
+  --ss-band-lavender: #FDF5F8;
+  --ss-band-border: #E4E4E8;
+  --ss-accent-ink: #A93D6B;
+  --ss-accent-rose: #A93D6B;
+  --ss-soft-pill: #FDEBF2;
+  --ss-soft-border: #F3B7D0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #18181b;
+    background-color: var(--ss-canvas);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

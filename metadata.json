@@ -1,0 +1,8 @@
+{
+  "name": "Sip Spark",
+  "description": "Sip Spark — Sparkling botanical beverages crafted in baby pink, white, and cool grey with instant WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
